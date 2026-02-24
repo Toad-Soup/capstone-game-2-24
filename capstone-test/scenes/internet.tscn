@@ -1,0 +1,573 @@
+[gd_scene load_steps=67 format=3 uid="uid://dn8thm4g3acu5"]
+
+[ext_resource type="Script" uid="uid://dwbv5g43jfcfx" path="res://scripts/reame.gd" id="1_8dril"]
+[ext_resource type="Texture2D" uid="uid://1uy0mj6gxi11" path="res://assets/windows assets/fixed_large_window.png" id="2_njycx"]
+[ext_resource type="Texture2D" uid="uid://c0q6ynmdxtydn" path="res://assets/windows assets/CloseRegular.png" id="3_28sab"]
+[ext_resource type="Texture2D" uid="uid://biqefow310vl8" path="res://assets/windows assets/ClosePressed.png" id="4_y0bc6"]
+[ext_resource type="Texture2D" uid="uid://dwhj0uvacxjn8" path="res://assets/windows assets/square_button.png" id="5_umyqc"]
+[ext_resource type="Texture2D" uid="uid://bf5og75d6hxxx" path="res://assets/windows assets/square_button_pressed.png" id="6_08qqm"]
+[ext_resource type="Texture2D" uid="uid://0c8fwvnvilhw" path="res://assets/windows assets/underscore_button.png" id="7_ohbvq"]
+[ext_resource type="Texture2D" uid="uid://cm4fqyya4rc3p" path="res://assets/windows assets/underscore_button_pressed.png" id="8_jhqfg"]
+[ext_resource type="FontFile" uid="uid://cowy224vxcl0m" path="res://assets/font/W95font-Bold.otf" id="9_w04h2"]
+[ext_resource type="FontFile" uid="uid://dqloqpqq2pu22" path="res://assets/font/W95font.otf" id="10_gba8b"]
+[ext_resource type="Texture2D" uid="uid://ccd6fmlno35ou" path="res://assets/windows assets/pointer.png" id="11_pbccn"]
+[ext_resource type="Texture2D" uid="uid://bxsxo4s34nw2i" path="res://assets/windows assets/read_me_ui.png" id="13_1rscf"]
+[ext_resource type="Texture2D" uid="uid://b2ha26urae48d" path="res://assets/windows assets/button.png" id="14_28sab"]
+[ext_resource type="Texture2D" uid="uid://haoqp6m70hj3" path="res://assets/windows assets/accent_bar.png" id="14_aoqe8"]
+[ext_resource type="Texture2D" uid="uid://bwyofssrf1myn" path="res://assets/windows assets/favorites_file_color.png" id="14_y0bc6"]
+[ext_resource type="Texture2D" uid="uid://ys020aqlvwqy" path="res://assets/windows assets/down_arrow.png" id="16_28sab"]
+[ext_resource type="Texture2D" uid="uid://dgignxj73ieyv" path="res://assets/windows assets/down_arrow_bar.png" id="16_y0bc6"]
+[ext_resource type="Script" uid="uid://d2voryec1ygwx" path="res://scripts/fav_panel.gd" id="18_umyqc"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5awyt"]
+texture = ExtResource("2_njycx")
+texture_margin_left = 6.0
+texture_margin_top = 40.0
+texture_margin_right = 6.0
+texture_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_umyqc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_08qqm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ohbvq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jhqfg"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_006r1"]
+texture = ExtResource("13_1rscf")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w04h2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gba8b"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pbccn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nwa1i"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1rscf"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_aoqe8"]
+texture = ExtResource("14_28sab")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_aoqe8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_prjct"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_m5j04"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n43vg"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mh20p"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4rpif"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3s0qe"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3j0f4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_locjm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_btqym"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_senqf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pxb4k"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ioa5m"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ibn2x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_es4d0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hk6my"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_10k46"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n52ks"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ejaep"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_o612x"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gegmo"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_11tc4"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8tyif"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nk8ln"]
+texture = ExtResource("3_28sab")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_umyqc"]
+texture = ExtResource("4_y0bc6")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5hsh4"]
+texture = ExtResource("4_y0bc6")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cva4x"]
+texture = ExtResource("3_28sab")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ejlfo"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vd21d"]
+texture = ExtResource("4_y0bc6")
+texture_margin_left = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bpquu"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0n4kk"]
+texture = ExtResource("5_umyqc")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ocl6v"]
+texture = ExtResource("6_08qqm")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gw0x2"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_03eab"]
+texture = ExtResource("7_ohbvq")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mjcm2"]
+texture = ExtResource("8_jhqfg")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bl2m3"]
+
+[node name="internet" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 1.0
+offset_top = -5.0
+offset_right = 1022.0
+offset_bottom = 760.0
+script = ExtResource("1_8dril")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = 8.0
+offset_right = 2.0
+offset_bottom = -49.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_5awyt")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 16.0
+offset_right = 929.0
+offset_bottom = 41.0
+theme_override_fonts/font = ExtResource("9_w04h2")
+text = "Internet"
+vertical_alignment = 1
+
+[node name="website" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 161.0
+offset_right = 1013.0
+offset_bottom = 705.0
+
+[node name="top_panel" type="Control" parent="."]
+anchors_preset = 0
+offset_top = 4.0
+offset_right = 1019.0
+offset_bottom = 92.0
+
+[node name="DownArrow" type="Sprite2D" parent="top_panel"]
+position = Vector2(100, 57)
+scale = Vector2(0.625, 0.53125)
+texture = ExtResource("16_28sab")
+
+[node name="AccentBar" type="Sprite2D" parent="top_panel"]
+position = Vector2(214.13101, 63.97236)
+rotation = 1.5707964
+scale = Vector2(3.2000008, 1.8834862)
+texture = ExtResource("14_aoqe8")
+
+[node name="Forward" type="Label" parent="top_panel"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 67.0
+offset_right = 190.0
+offset_bottom = 88.541664
+theme_override_colors/font_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+theme_override_fonts/font = ExtResource("10_gba8b")
+theme_override_font_sizes/font_size = 22
+text = "Forward"
+
+[node name="Pointer" type="Sprite2D" parent="top_panel/Forward"]
+position = Vector2(35, -21)
+scale = Vector2(2, 2.25)
+texture = ExtResource("11_pbccn")
+
+[node name="Back" type="Label" parent="top_panel"]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 67.0
+offset_right = 56.0
+offset_bottom = 78.888885
+theme_override_colors/font_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+theme_override_fonts/font = ExtResource("10_gba8b")
+theme_override_font_sizes/font_size = 22
+text = "Back"
+vertical_alignment = 2
+
+[node name="Pointer2" type="Sprite2D" parent="top_panel/Back"]
+position = Vector2(22.000004, -6)
+rotation = 3.1415925
+scale = Vector2(2.0624993, 2.3481443)
+texture = ExtResource("11_pbccn")
+
+[node name="stop\'" type="Label" parent="top_panel"]
+layout_mode = 0
+offset_left = 235.0
+offset_top = 67.0
+offset_right = 269.0
+offset_bottom = 90.0
+theme_override_colors/font_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+theme_override_fonts/font = ExtResource("10_gba8b")
+theme_override_font_sizes/font_size = 22
+text = "stop"
+
+[node name="refresh" type="Label" parent="top_panel"]
+layout_mode = 0
+offset_left = 311.0
+offset_top = 68.0
+offset_right = 368.0
+offset_bottom = 91.0
+theme_override_colors/font_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+theme_override_fonts/font = ExtResource("10_gba8b")
+theme_override_font_sizes/font_size = 22
+text = "refresh"
+
+[node name="home" type="Label" parent="top_panel"]
+layout_mode = 0
+offset_left = 406.0
+offset_top = 68.0
+offset_right = 454.0
+offset_bottom = 91.0
+theme_override_colors/font_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+theme_override_fonts/font = ExtResource("10_gba8b")
+theme_override_font_sizes/font_size = 22
+text = "home"
+
+[node name="fav" type="Label" parent="top_panel"]
+layout_mode = 0
+offset_left = 485.0
+offset_top = 69.0
+offset_right = 560.0
+offset_bottom = 92.0
+theme_override_colors/font_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+theme_override_fonts/font = ExtResource("10_gba8b")
+theme_override_font_sizes/font_size = 22
+text = "favorites"
+
+[node name="DownArrow2" type="Sprite2D" parent="top_panel/fav"]
+position = Vector2(66.00001, -14)
+scale = Vector2(0.5312505, 0.5)
+texture = ExtResource("16_28sab")
+
+[node name="FavoritesFileColor" type="Sprite2D" parent="top_panel/fav"]
+position = Vector2(27.000061, -16.75)
+scale = Vector2(2.5000012, 2.2187495)
+texture = ExtResource("14_y0bc6")
+
+[node name="Button" type="Button" parent="top_panel/fav"]
+layout_mode = 0
+offset_left = -1.0
+offset_top = -32.0
+offset_right = 77.0
+offset_bottom = 18.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_umyqc")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_08qqm")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_ohbvq")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jhqfg")
+
+[node name="bottom_panel" type="Control" parent="."]
+anchors_preset = 0
+offset_left = 5.0
+offset_top = 92.0
+offset_right = 1020.0
+offset_bottom = 157.0
+
+[node name="location_label" type="Label" parent="bottom_panel"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 19.0
+offset_right = 128.0
+offset_bottom = 57.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("9_w04h2")
+theme_override_font_sizes/font_size = 27
+text = "Location:"
+vertical_alignment = 1
+
+[node name="adress_panel" type="Panel" parent="bottom_panel"]
+layout_mode = 0
+offset_left = 134.0
+offset_top = 15.0
+offset_right = 844.0
+offset_bottom = 56.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_006r1")
+
+[node name="Button" type="Sprite2D" parent="bottom_panel"]
+position = Vector2(823.5, 35.5)
+scale = Vector2(2.0625, 2.0625002)
+texture = ExtResource("14_28sab")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bottom_panel"]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 5.0
+offset_right = 1011.0
+offset_bottom = 10.0
+texture = ExtResource("14_aoqe8")
+region_rect = Rect2(0, 0, 16, 2)
+patch_margin_left = 1
+patch_margin_right = 1
+
+[node name="DownArrowBar" type="Sprite2D" parent="bottom_panel"]
+position = Vector2(824.00006, 33)
+scale = Vector2(0.8671886, 0.953125)
+texture = ExtResource("16_y0bc6")
+
+[node name="bookmarks" type="Control" parent="."]
+anchors_preset = 0
+offset_left = 5.0
+offset_top = 152.0
+offset_right = 1014.0
+offset_bottom = 192.0
+
+[node name="NinePatchRect" type="NinePatchRect" parent="bookmarks"]
+layout_mode = 0
+offset_left = -1.0
+offset_top = 2.0
+offset_right = 1010.0
+offset_bottom = 7.0
+texture = ExtResource("14_aoqe8")
+patch_margin_right = 1
+
+[node name="fav_panel" type="Control" parent="."]
+layout_mode = 1
+anchor_right = 0.13900001
+anchor_bottom = 0.26200002
+offset_top = 7.0
+offset_right = 882.081
+offset_bottom = 519.56995
+script = ExtResource("18_umyqc")
+
+[node name="fav_button" type="Button" parent="fav_panel"]
+layout_mode = 0
+offset_left = 483.0
+offset_top = 39.0
+offset_right = 561.0
+offset_bottom = 93.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_w04h2")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_gba8b")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_pbccn")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_nwa1i")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1rscf")
+
+[node name="button_layer" type="CanvasLayer" parent="fav_panel"]
+
+[node name="Panel" type="Panel" parent="fav_panel/button_layer"]
+offset_left = 481.0
+offset_top = 98.0
+offset_right = 599.0
+offset_bottom = 220.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_aoqe8")
+
+[node name="guild_button" type="Button" parent="fav_panel/button_layer/Panel"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 5.0
+offset_right = 113.0
+offset_bottom = 29.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("10_gba8b")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_aoqe8")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_prjct")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_m5j04")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_n43vg")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_mh20p")
+text = "Guild Webpage"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="fav_panel/button_layer/Panel/guild_button"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 27.0
+offset_right = 106.0
+offset_bottom = 28.0
+texture = ExtResource("14_aoqe8")
+patch_margin_left = 3
+patch_margin_right = 5
+
+[node name="magic_button" type="Button" parent="fav_panel/button_layer/Panel"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 35.0
+offset_right = 108.0
+offset_bottom = 59.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("10_gba8b")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4rpif")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_3s0qe")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_3j0f4")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_locjm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_btqym")
+text = "Magic Site"
+
+[node name="NinePatchRect2" type="NinePatchRect" parent="fav_panel/button_layer/Panel/magic_button"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 25.0
+offset_right = 106.0
+offset_bottom = 26.0
+texture = ExtResource("14_aoqe8")
+patch_margin_left = 3
+patch_margin_right = 5
+
+[node name="space_button" type="Button" parent="fav_panel/button_layer/Panel"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 64.0
+offset_right = 111.0
+offset_bottom = 85.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("10_gba8b")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_senqf")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_pxb4k")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_ioa5m")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_ibn2x")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_es4d0")
+text = "Space Site"
+
+[node name="NinePatchRect3" type="NinePatchRect" parent="fav_panel/button_layer/Panel/space_button"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 25.0
+offset_right = 106.0
+offset_bottom = 26.0
+texture = ExtResource("14_aoqe8")
+patch_margin_left = 3
+patch_margin_right = 5
+
+[node name="religion_button" type="Button" parent="fav_panel/button_layer/Panel"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 94.0
+offset_right = 111.0
+offset_bottom = 114.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("10_gba8b")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_hk6my")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_10k46")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_n52ks")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_ejaep")
+text = "Religious Site"
+
+[node name="top_buttons" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="drag_button" type="Button" parent="top_buttons"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.016
+anchor_bottom = 0.017
+offset_left = 6.0
+offset_top = 5.0
+offset_right = 905.664
+offset_bottom = 21.925001
+theme_override_styles/normal = SubResource("StyleBoxTexture_o612x")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_gegmo")
+theme_override_styles/hover = SubResource("StyleBoxTexture_11tc4")
+theme_override_styles/focus = SubResource("StyleBoxTexture_8tyif")
+
+[node name="close_" type="Button" parent="top_buttons"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.95600003
+anchor_top = 0.026
+anchor_right = 0.95600003
+anchor_bottom = 0.038000003
+offset_left = 954.76
+offset_top = 15.96
+offset_right = 974.76
+offset_bottom = 33.48
+theme_override_styles/normal = SubResource("StyleBoxTexture_nk8ln")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_umyqc")
+theme_override_styles/hover = SubResource("StyleBoxTexture_5hsh4")
+
+[node name="close_button" type="Button" parent="top_buttons/close_"]
+visible = false
+layout_mode = 0
+offset_left = -737.0
+offset_right = -717.0
+offset_bottom = 18.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_cva4x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ejlfo")
+theme_override_styles/hover = SubResource("StyleBoxTexture_vd21d")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bpquu")
+
+[node name="square_button" type="Button" parent="top_buttons"]
+layout_mode = 0
+offset_left = 937.0
+offset_top = 17.0
+offset_right = 957.0
+offset_bottom = 35.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_0n4kk")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ocl6v")
+theme_override_styles/focus = SubResource("StyleBoxTexture_gw0x2")
+
+[node name="line_button" type="Button" parent="top_buttons"]
+layout_mode = 0
+offset_left = 965.0
+offset_top = 17.0
+offset_right = 985.0
+offset_bottom = 35.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_03eab")
+theme_override_styles/hover = SubResource("StyleBoxTexture_mjcm2")
+theme_override_styles/focus = SubResource("StyleBoxTexture_bl2m3")
+
+[connection signal="pressed" from="fav_panel/fav_button" to="fav_panel" method="_on_fav_button_pressed"]
+[connection signal="pressed" from="fav_panel/button_layer/Panel/guild_button" to="fav_panel" method="_on_guild_button_pressed"]
+[connection signal="pressed" from="fav_panel/button_layer/Panel/magic_button" to="fav_panel" method="_on_magic_button_pressed"]
+[connection signal="pressed" from="fav_panel/button_layer/Panel/space_button" to="fav_panel" method="_on_space_button_pressed"]
+[connection signal="button_down" from="top_buttons/drag_button" to="." method="_on_drag_button_button_down"]
+[connection signal="button_up" from="top_buttons/drag_button" to="." method="_on_drag_button_button_up"]
+[connection signal="button_down" from="top_buttons/close_" to="." method="_on_close_button_button_down"]

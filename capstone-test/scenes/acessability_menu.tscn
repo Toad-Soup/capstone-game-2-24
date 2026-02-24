@@ -1,0 +1,264 @@
+[gd_scene load_steps=33 format=3 uid="uid://bfbvx22hnjhi4"]
+
+[ext_resource type="Script" uid="uid://ws81j3hy67ha" path="res://scripts/acessability_menu.gd" id="1_cngv4"]
+[ext_resource type="Texture2D" uid="uid://1uy0mj6gxi11" path="res://assets/windows assets/fixed_large_window.png" id="1_pynpk"]
+[ext_resource type="Texture2D" uid="uid://c0q6ynmdxtydn" path="res://assets/windows assets/CloseRegular.png" id="2_iuugt"]
+[ext_resource type="FontFile" uid="uid://dqloqpqq2pu22" path="res://assets/font/W95font.otf" id="2_tfqu3"]
+[ext_resource type="Texture2D" uid="uid://b2ha26urae48d" path="res://assets/windows assets/button.png" id="3_b71od"]
+[ext_resource type="Texture2D" uid="uid://biqefow310vl8" path="res://assets/windows assets/ClosePressed.png" id="3_cngv4"]
+[ext_resource type="Texture2D" uid="uid://c83x75felaaog" path="res://assets/windows assets/inverse_button.png" id="4_iuugt"]
+[ext_resource type="Texture2D" uid="uid://bqxis4x5sucwc" path="res://assets/windows assets/accessibility_key_pointer.png" id="5_tfqu3"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cngv4"]
+texture = ExtResource("1_pynpk")
+texture_margin_left = 7.0
+texture_margin_top = 40.0
+texture_margin_right = 7.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l45kv"]
+texture = ExtResource("2_iuugt")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_y6jma"]
+texture = ExtResource("3_cngv4")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1qjlg"]
+texture = ExtResource("3_cngv4")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u7ifk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_px2p7"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0vg30"]
+texture = ExtResource("3_b71od")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7bphg"]
+texture = ExtResource("4_iuugt")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_k3rt7"]
+texture = ExtResource("4_iuugt")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l45kv"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2pyh8"]
+texture = ExtResource("3_b71od")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ilw6n"]
+texture = ExtResource("4_iuugt")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cc4vf"]
+texture = ExtResource("4_iuugt")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_y6jma"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pynpk"]
+texture = ExtResource("3_b71od")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tfqu3"]
+texture = ExtResource("4_iuugt")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_b71od"]
+texture = ExtResource("4_iuugt")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iuugt"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cngv4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0vg30"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7bphg"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_k3rt7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2pyh8"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_scyj0"]
+texture = ExtResource("3_b71od")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[node name="Acessability_menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -427.0
+offset_bottom = -316.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cngv4")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 235.0
+offset_top = 94.0
+offset_right = 581.0
+offset_bottom = 441.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_cngv4")
+
+[node name="close_button" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 320.0
+offset_top = 10.0
+offset_right = 336.0
+offset_bottom = 25.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_l45kv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_y6jma")
+theme_override_styles/hover = SubResource("StyleBoxTexture_1qjlg")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_u7ifk")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_px2p7")
+
+[node name="apply_button" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 254.0
+offset_top = 311.0
+offset_right = 331.0
+offset_bottom = 338.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_tfqu3")
+theme_override_styles/normal = SubResource("StyleBoxTexture_0vg30")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_7bphg")
+theme_override_styles/hover = SubResource("StyleBoxTexture_k3rt7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_l45kv")
+text = "Apply"
+
+[node name="cancel_button" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 170.0
+offset_top = 311.0
+offset_right = 248.0
+offset_bottom = 338.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_tfqu3")
+theme_override_styles/normal = SubResource("StyleBoxTexture_2pyh8")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ilw6n")
+theme_override_styles/hover = SubResource("StyleBoxTexture_cc4vf")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_y6jma")
+text = "Cancel"
+
+[node name="ok_button" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 87.0
+offset_top = 312.0
+offset_right = 164.0
+offset_bottom = 338.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_tfqu3")
+theme_override_styles/normal = SubResource("StyleBoxTexture_pynpk")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_tfqu3")
+theme_override_styles/hover = SubResource("StyleBoxTexture_b71od")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_iuugt")
+text = "OK"
+
+[node name="Label" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 7.0
+offset_right = 301.0
+offset_bottom = 30.0
+theme_override_fonts/font = ExtResource("2_tfqu3")
+text = "Accessability Menu"
+vertical_alignment = 1
+
+[node name="AccessibilityKeyPointer" type="Sprite2D" parent="Panel"]
+position = Vector2(22, 17)
+scale = Vector2(0.6875, 0.65625)
+texture = ExtResource("5_tfqu3")
+
+[node name="drag_button" type="Button" parent="Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.033
+anchor_bottom = 0.023000002
+offset_left = 2.0
+offset_top = 3.0
+offset_right = 303.582
+offset_bottom = 22.019
+theme_override_styles/normal = SubResource("StyleBoxEmpty_cngv4")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_0vg30")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_7bphg")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_k3rt7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_2pyh8")
+
+[node name="TabContainer" type="TabContainer" parent="."]
+layout_mode = 0
+offset_left = 242.0
+offset_top = 145.0
+offset_right = 573.0
+offset_bottom = 394.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_scyj0")
+current_tab = 2
+
+[node name="Button" type="Button" parent="TabContainer"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "mouse"
+metadata/_tab_index = 0
+
+[node name="Button2" type="Button" parent="TabContainer"]
+visible = false
+layout_mode = 2
+text = "keys"
+metadata/_tab_index = 1
+
+[node name="Button3" type="Button" parent="TabContainer"]
+layout_mode = 2
+text = "audio/visual"
+metadata/_tab_index = 2
+
+[connection signal="pressed" from="Panel/close_button" to="." method="_on_close_button_pressed"]
+[connection signal="pressed" from="Panel/apply_button" to="." method="_on_apply_button_pressed"]
+[connection signal="pressed" from="Panel/cancel_button" to="." method="_on_cancel_button_pressed"]
+[connection signal="button_down" from="Panel/drag_button" to="." method="_on_drag_button_down"]
+[connection signal="button_up" from="Panel/drag_button" to="." method="_on_drag_button_up"]

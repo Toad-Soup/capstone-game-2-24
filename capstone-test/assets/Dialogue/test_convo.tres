@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Conversation" load_steps=2 format=3 uid="uid://cw32klojjs2t4"]
+
+[ext_resource type="Script" uid="uid://7rx6qngh1fdf" path="res://scripts/conversation.gd" id="1_glfwj"]
+
+[resource]
+script = ExtResource("1_glfwj")
+dialogue = Array[String](["hey!", "what r u up to?", "whats this??", "ok ill check it out :p", "misc", "testing", "random", "leh9gwpo"])
+response = Array[String](["Hello", "test", "misc text", "bleh", "misc ", "testing", "EFSF", "SEFEGER"])
+sender = "TruthSeeker"
+metadata/_custom_type_script = "uid://7rx6qngh1fdf"

@@ -1,0 +1,76 @@
+[gd_scene load_steps=13 format=3 uid="uid://d2cx713cy78ey"]
+
+[ext_resource type="Shader" uid="uid://ce2yxekpan0jj" path="res://shaders/greyscale.gdshader" id="1_k0juu"]
+[ext_resource type="Texture2D" uid="uid://ybjtsfk16vgd" path="res://texture_01.png" id="2_71j4m"]
+[ext_resource type="Texture2D" uid="uid://b6rph258s2v5q" path="res://assets/CarpetText.jpg" id="2_k0juu"]
+[ext_resource type="PackedScene" uid="uid://bpyem3iaxiv0y" path="res://scenes/player.tscn" id="2_rwgxs"]
+[ext_resource type="Texture2D" uid="uid://bkiyj32pbrbl3" path="res://assets/CarpetText2.jpg" id="4_qfnet"]
+[ext_resource type="PackedScene" uid="uid://bniv2gvybwtxs" path="res://scenes/Room.tscn" id="6_i7141"]
+[ext_resource type="PackedScene" uid="uid://bohalfttuqgwt" path="res://scenes/merge_bed.tscn" id="7_4mrxx"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_71j4m"]
+shader = ExtResource("1_k0juu")
+
+[sub_resource type="Environment" id="Environment_k0juu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qfnet"]
+albedo_texture = ExtResource("2_71j4m")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i7141"]
+albedo_texture = ExtResource("2_k0juu")
+uv1_scale = Vector3(10, 10, 10)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_71j4m"]
+albedo_texture = ExtResource("4_qfnet")
+uv1_scale = Vector3(2, 2, 2)
+
+[node name="world" type="Node3D"]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+visible = false
+
+[node name="blackShader" type="ColorRect" parent="CanvasLayer"]
+material = SubResource("ShaderMaterial_71j4m")
+offset_right = 1171.0
+offset_bottom = 668.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_k0juu")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.445, -4.413112, -1.988)
+visible = false
+material_override = SubResource("StandardMaterial3D_qfnet")
+use_collision = true
+collision_layer = 2
+collision_mask = 0
+size = Vector3(10, 1, 10)
+material = SubResource("StandardMaterial3D_i7141")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.037274122, -1.3303452, -0.5422262)
+use_collision = true
+size = Vector3(10, 1, 10)
+material = SubResource("StandardMaterial3D_71j4m")
+
+[node name="Player" parent="." instance=ExtResource("2_rwgxs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5642488, 0.5486343, 1.5614846)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.38234872, 1.9205065, -1.8879504)
+light_color = Color(1.0961504, 0.96778125, 0.62546355, 1)
+light_energy = 0.34
+shadow_enabled = true
+
+[node name="SpotLight3D" type="SpotLight3D" parent="."]
+transform = Transform3D(-0.10909509, -0.8644649, 0.49071252, -0.003136959, 0.493956, 0.86948127, -0.99402636, 0.09331679, -0.056599963, 0.124978304, 1.1993613, -2.5194545)
+light_energy = 0.558
+shadow_enabled = true
+spot_angle = 60.084126
+
+[node name="FinishedRoom" parent="." instance=ExtResource("6_i7141")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21624279, -0.31656265, -1.4268069)
+
+[node name="mergeBed" parent="." instance=ExtResource("7_4mrxx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.406627, -0.31656265, -0.092760086)
+visible = false

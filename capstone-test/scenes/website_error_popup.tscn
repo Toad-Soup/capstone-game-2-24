@@ -1,0 +1,142 @@
+[gd_scene load_steps=19 format=3 uid="uid://qsa2j3sm11f"]
+
+[ext_resource type="Script" uid="uid://dwbv5g43jfcfx" path="res://scripts/reame.gd" id="1_u1h16"]
+[ext_resource type="Texture2D" uid="uid://1uy0mj6gxi11" path="res://assets/windows assets/fixed_large_window.png" id="2_6p5it"]
+[ext_resource type="Texture2D" uid="uid://c0q6ynmdxtydn" path="res://assets/windows assets/CloseRegular.png" id="3_s155d"]
+[ext_resource type="Texture2D" uid="uid://biqefow310vl8" path="res://assets/windows assets/ClosePressed.png" id="4_o6p8u"]
+[ext_resource type="FontFile" uid="uid://dqloqpqq2pu22" path="res://assets/font/W95font.otf" id="5_cmv8f"]
+[ext_resource type="Texture2D" uid="uid://b2ha26urae48d" path="res://assets/windows assets/button.png" id="6_umsbk"]
+[ext_resource type="Texture2D" uid="uid://c83x75felaaog" path="res://assets/windows assets/inverse_button.png" id="7_71djf"]
+[ext_resource type="Texture2D" uid="uid://dnt4gyjsrowhx" path="res://assets/windows assets/msg_error-0.png" id="8_ln3mo"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5awyt"]
+texture = ExtResource("2_6p5it")
+texture_margin_left = 6.0
+texture_margin_top = 40.0
+texture_margin_right = 6.0
+texture_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nk8ln"]
+texture = ExtResource("3_s155d")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5hsh4"]
+texture = ExtResource("4_o6p8u")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_o612x"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gegmo"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_11tc4"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8tyif"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wtti1"]
+texture = ExtResource("6_umsbk")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pvlhh"]
+texture = ExtResource("7_71djf")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kdu6k"]
+
+[node name="ErrorPopup" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 384.0
+offset_top = 92.0
+offset_right = 828.0
+offset_bottom = 277.0
+script = ExtResource("1_u1h16")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1.0
+offset_right = 33.0
+offset_bottom = -28.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_5awyt")
+
+[node name="close_button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0020001
+anchor_top = 0.043
+anchor_right = 1.0500001
+anchor_bottom = 0.141
+offset_left = 0.11193848
+offset_top = 0.045003414
+offset_right = -0.20007324
+offset_bottom = -0.08499718
+theme_override_styles/normal = SubResource("StyleBoxTexture_nk8ln")
+theme_override_styles/hover = SubResource("StyleBoxTexture_5hsh4")
+
+[node name="drag_button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.016
+anchor_bottom = 0.017
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 434.896
+offset_bottom = 25.855
+theme_override_styles/normal = SubResource("StyleBoxTexture_o612x")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_gegmo")
+theme_override_styles/hover = SubResource("StyleBoxTexture_11tc4")
+theme_override_styles/focus = SubResource("StyleBoxTexture_8tyif")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 8.0
+offset_right = 191.0
+offset_bottom = 30.0
+theme_override_fonts/font = ExtResource("5_cmv8f")
+text = "Microsoft Internet Explorer"
+vertical_alignment = 1
+
+[node name="ok_button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 188.0
+offset_top = 119.0
+offset_right = 278.0
+offset_bottom = 139.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_cmv8f")
+theme_override_styles/normal = SubResource("StyleBoxTexture_wtti1")
+theme_override_styles/hover = SubResource("StyleBoxTexture_pvlhh")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_kdu6k")
+text = "Ok"
+
+[node name="Label2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 40.0
+offset_right = 421.0
+offset_bottom = 104.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_cmv8f")
+theme_override_font_sizes/font_size = 15
+text = "Internet Explorer cannot open Internet site 
+
+A connecton to the server could not be established"
+autowrap_mode = 3
+
+[node name="MsgError0" type="Sprite2D" parent="."]
+position = Vector2(30, 63)
+texture = ExtResource("8_ln3mo")
+
+[connection signal="button_down" from="close_button" to="." method="_on_close_button_button_down"]
+[connection signal="button_down" from="drag_button" to="." method="_on_drag_button_button_down"]
+[connection signal="button_up" from="drag_button" to="." method="_on_drag_button_button_up"]
+[connection signal="button_down" from="ok_button" to="." method="_on_ok_button_button_down"]

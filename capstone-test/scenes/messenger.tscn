@@ -1,0 +1,370 @@
+[gd_scene load_steps=40 format=3 uid="uid://dhwxyiwbtd32y"]
+
+[ext_resource type="Script" uid="uid://dwbv5g43jfcfx" path="res://scripts/reame.gd" id="1_opha2"]
+[ext_resource type="Texture2D" uid="uid://1uy0mj6gxi11" path="res://assets/windows assets/fixed_large_window.png" id="2_g6f65"]
+[ext_resource type="Texture2D" uid="uid://c0q6ynmdxtydn" path="res://assets/windows assets/CloseRegular.png" id="3_cpex6"]
+[ext_resource type="Texture2D" uid="uid://biqefow310vl8" path="res://assets/windows assets/ClosePressed.png" id="4_hh13j"]
+[ext_resource type="Texture2D" uid="uid://dwhj0uvacxjn8" path="res://assets/windows assets/square_button.png" id="5_16exf"]
+[ext_resource type="Texture2D" uid="uid://bf5og75d6hxxx" path="res://assets/windows assets/square_button_pressed.png" id="6_n53u7"]
+[ext_resource type="Texture2D" uid="uid://0c8fwvnvilhw" path="res://assets/windows assets/underscore_button.png" id="7_1had2"]
+[ext_resource type="Texture2D" uid="uid://cm4fqyya4rc3p" path="res://assets/windows assets/underscore_button_pressed.png" id="8_etbii"]
+[ext_resource type="FontFile" uid="uid://dqloqpqq2pu22" path="res://assets/font/W95font.otf" id="9_vib8p"]
+[ext_resource type="Texture2D" uid="uid://bxsxo4s34nw2i" path="res://assets/windows assets/read_me_ui.png" id="10_w7ou4"]
+[ext_resource type="Texture2D" uid="uid://datiiquqfib2g" path="res://assets/windows assets/file_edit_search.png" id="11_pl1lw"]
+[ext_resource type="Texture2D" uid="uid://b2ha26urae48d" path="res://assets/windows assets/button.png" id="12_ne81b"]
+[ext_resource type="Texture2D" uid="uid://c83x75felaaog" path="res://assets/windows assets/inverse_button.png" id="13_gxi6l"]
+[ext_resource type="Script" uid="uid://bgvuxm2c6hvby" path="res://scripts/scroll.gd" id="14_wlxvq"]
+[ext_resource type="Resource" uid="uid://cw32klojjs2t4" path="res://assets/Dialogue/test_convo.tres" id="15_g6f65"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5awyt"]
+texture = ExtResource("2_g6f65")
+texture_margin_left = 6.0
+texture_margin_top = 40.0
+texture_margin_right = 6.0
+texture_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nk8ln"]
+texture = ExtResource("3_cpex6")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5hsh4"]
+texture = ExtResource("4_hh13j")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cva4x"]
+texture = ExtResource("3_cpex6")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ejlfo"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vd21d"]
+texture = ExtResource("4_hh13j")
+texture_margin_left = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bpquu"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0n4kk"]
+texture = ExtResource("5_16exf")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ocl6v"]
+texture = ExtResource("6_n53u7")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gw0x2"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_03eab"]
+texture = ExtResource("7_1had2")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mjcm2"]
+texture = ExtResource("8_etbii")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bl2m3"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_o612x"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gegmo"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_11tc4"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8tyif"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_006r1"]
+texture = ExtResource("10_w7ou4")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_isjea"]
+texture = ExtResource("12_ne81b")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_opsd8"]
+texture = ExtResource("13_gxi6l")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mhrp8"]
+texture = ExtResource("13_gxi6l")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6o88l"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ukyd5"]
+texture = ExtResource("12_ne81b")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+expand_margin_left = 10.0
+expand_margin_top = 4.0
+
+[sub_resource type="Theme" id="Theme_cva4x"]
+VScrollBar/styles/scroll = SubResource("StyleBoxTexture_ukyd5")
+
+[node name="Messenger" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 384.0
+offset_top = 92.0
+offset_right = 671.0
+offset_bottom = 567.0
+script = ExtResource("1_opha2")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_5awyt")
+
+[node name="close_" type="Button" parent="Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.95600003
+anchor_top = 0.038000003
+anchor_right = 0.95600003
+anchor_bottom = 0.038000003
+offset_left = -17.37201
+offset_top = -9.088001
+offset_right = 2.6279907
+offset_bottom = 8.911999
+theme_override_styles/normal = SubResource("StyleBoxTexture_nk8ln")
+theme_override_styles/hover = SubResource("StyleBoxTexture_5hsh4")
+
+[node name="close_button" type="Button" parent="Panel"]
+visible = false
+layout_mode = 0
+offset_left = 257.0
+offset_top = 9.0
+offset_right = 277.0
+offset_bottom = 27.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_cva4x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ejlfo")
+theme_override_styles/hover = SubResource("StyleBoxTexture_vd21d")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bpquu")
+
+[node name="square_button" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 209.0
+offset_top = 9.0
+offset_right = 229.0
+offset_bottom = 27.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_0n4kk")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ocl6v")
+theme_override_styles/focus = SubResource("StyleBoxTexture_gw0x2")
+
+[node name="line_button" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 233.0
+offset_top = 9.0
+offset_right = 253.0
+offset_bottom = 27.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_03eab")
+theme_override_styles/hover = SubResource("StyleBoxTexture_mjcm2")
+theme_override_styles/focus = SubResource("StyleBoxTexture_bl2m3")
+
+[node name="drag_button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.016
+anchor_bottom = 0.017
+offset_left = 6.0
+offset_top = 5.0
+offset_right = 200.408
+offset_bottom = 21.925
+theme_override_styles/normal = SubResource("StyleBoxTexture_o612x")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_gegmo")
+theme_override_styles/hover = SubResource("StyleBoxTexture_11tc4")
+theme_override_styles/focus = SubResource("StyleBoxTexture_8tyif")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 6.0
+offset_right = 191.0
+offset_bottom = 30.0
+theme_override_fonts/font = ExtResource("9_vib8p")
+text = " Instant Message"
+vertical_alignment = 1
+
+[node name="TextPanel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 63.0
+offset_right = 270.0
+offset_bottom = 369.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_006r1")
+
+[node name="FileEditSearch" type="Sprite2D" parent="."]
+position = Vector2(103.12499, 46.874992)
+scale = Vector2(0.31694216, 0.32333308)
+texture = ExtResource("11_pl1lw")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 63.0
+offset_right = 266.0
+offset_bottom = 364.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer"]
+layout_mode = 2
+
+[node name="Choicepanel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 382.0
+offset_right = 201.0
+offset_bottom = 450.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_006r1")
+
+[node name="send_button" type="Button" parent="Choicepanel"]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 1.0
+offset_right = 258.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/icon_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("9_vib8p")
+theme_override_styles/normal = SubResource("StyleBoxTexture_isjea")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_opsd8")
+theme_override_styles/hover = SubResource("StyleBoxTexture_mhrp8")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_6o88l")
+text = "Send"
+
+[node name="typing_label" type="RichTextLabel" parent="Choicepanel"]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 8.0
+offset_right = 189.0
+offset_bottom = 61.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("9_vib8p")
+bbcode_enabled = true
+text = "
+"
+visible_characters_behavior = 1
+
+[node name="is_typing" type="Label" parent="Choicepanel"]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 68.0
+offset_right = 192.0
+offset_bottom = 92.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("9_vib8p")
+text = "reciever is typing..."
+vertical_alignment = 1
+
+[node name="GameInfo2" type="Control" parent="."]
+custom_minimum_size = Vector2(0, 300)
+anchors_preset = 0
+offset_left = 15.0
+offset_top = 69.0
+offset_right = 266.0
+offset_bottom = 369.0
+script = ExtResource("14_wlxvq")
+conversation = ExtResource("15_g6f65")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="GameInfo2"]
+layout_mode = 0
+offset_right = 250.0
+offset_bottom = 296.0
+theme = SubResource("Theme_cva4x")
+
+[node name="rows" type="VBoxContainer" parent="GameInfo2/ScrollContainer"]
+clip_contents = true
+custom_minimum_size = Vector2(0, 300)
+layout_mode = 2
+
+[node name="Text" type="Control" parent="GameInfo2/ScrollContainer/rows"]
+custom_minimum_size = Vector2(250, 40)
+layout_mode = 2
+
+[node name="message" type="RichTextLabel" parent="GameInfo2/ScrollContainer/rows/Text"]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 22.0
+offset_right = 245.0
+offset_bottom = 42.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("9_vib8p")
+text = "message
+"
+tab_size = 3
+
+[node name="sender" type="RichTextLabel" parent="GameInfo2/ScrollContainer/rows/Text"]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = 249.0
+offset_bottom = 26.0
+theme_override_colors/default_color = Color(0.14901961, 0.2, 0.73333335, 1)
+theme_override_fonts/normal_font = ExtResource("9_vib8p")
+text = "sender
+"
+tab_size = 1
+
+[node name="response" type="Control" parent="GameInfo2/ScrollContainer/rows"]
+custom_minimum_size = Vector2(0, 37)
+layout_mode = 2
+
+[node name="receiver" type="RichTextLabel" parent="GameInfo2/ScrollContainer/rows/response"]
+layout_mode = 0
+offset_left = 5.0
+offset_right = 246.0
+offset_bottom = 19.0
+theme_override_colors/default_color = Color(0.8, 0.14117648, 0.10980392, 1)
+theme_override_fonts/normal_font = ExtResource("9_vib8p")
+text = "reciever"
+
+[node name="response" type="RichTextLabel" parent="GameInfo2/ScrollContainer/rows/response"]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 19.0
+offset_right = 249.0
+offset_bottom = 35.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("9_vib8p")
+text = "response"
+
+[node name="Label2" type="Label" parent="GameInfo2/ScrollContainer"]
+visible = false
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+theme_override_fonts/font = ExtResource("9_vib8p")
+text = "Never give out your password or credit card number in an instant message conversation"
+autowrap_mode = 3
+
+[node name="Scroll" type="ScrollContainer" parent="GameInfo2"]
+visible = false
+layout_mode = 0
+offset_left = 6.0
+offset_right = 247.0
+offset_bottom = 295.0
+
+[node name="history_rows" type="VBoxContainer" parent="GameInfo2/Scroll"]
+custom_minimum_size = Vector2(240, 60)
+layout_mode = 2
+alignment = 1
+
+[connection signal="button_down" from="Panel/close_" to="." method="_on_close_button_button_down"]
+[connection signal="button_down" from="drag_button" to="." method="_on_drag_button_button_down"]
+[connection signal="button_up" from="drag_button" to="." method="_on_drag_button_button_up"]
+[connection signal="pressed" from="Choicepanel/send_button" to="GameInfo2" method="_on_send_button_pressed"]

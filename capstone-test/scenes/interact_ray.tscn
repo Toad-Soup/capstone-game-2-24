@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://dhcifcg6oxw6t"]
+
+[ext_resource type="Script" uid="uid://dc3pvnn13g8ru" path="res://scripts/interact_ray.gd" id="1_jrvnc"]
+[ext_resource type="FontFile" uid="uid://dqloqpqq2pu22" path="res://assets/font/W95font.otf" id="2_up2mk"]
+
+[node name="InteractRay" type="RayCast3D"]
+target_position = Vector3(0, 0, -1)
+collision_mask = 3
+collide_with_areas = true
+debug_shape_custom_color = Color(0.9098039, 0.72156864, 0.7529412, 1)
+script = ExtResource("1_jrvnc")
+
+[node name="Prompt" type="Label" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -397.0
+offset_top = 59.0
+offset_right = 404.0
+offset_bottom = 173.6875
+grow_horizontal = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_up2mk")
+theme_override_font_sizes/font_size = 37
+text = "PLEASE KILL ME
+
+"
+horizontal_alignment = 1
+vertical_alignment = 1

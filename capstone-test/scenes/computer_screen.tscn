@@ -1,0 +1,536 @@
+[gd_scene load_steps=73 format=3 uid="uid://bjgehp5ycd356"]
+
+[ext_resource type="Texture2D" uid="uid://b2awwinoeieje" path="res://assets/windows assets/my computer.png" id="1_2nwe5"]
+[ext_resource type="Script" uid="uid://c46ohg7gwtxv3" path="res://scripts/computer_screen.gd" id="1_an14a"]
+[ext_resource type="FontFile" uid="uid://dqloqpqq2pu22" path="res://assets/font/W95font.otf" id="2_puy63"]
+[ext_resource type="Texture2D" uid="uid://bg0bgms1dpqxo" path="res://assets/windows assets/recycle_bin.png" id="3_y0uoc"]
+[ext_resource type="Texture2D" uid="uid://df8mc4w5iqji4" path="res://assets/windows assets/e_explorer.png" id="4_b7bow"]
+[ext_resource type="Texture2D" uid="uid://bscqmdmxj37el" path="res://assets/windows assets/music_player.png" id="5_hipdu"]
+[ext_resource type="FontFile" uid="uid://cowy224vxcl0m" path="res://assets/font/W95font-Bold.otf" id="6_26dth"]
+[ext_resource type="Texture2D" uid="uid://b2ha26urae48d" path="res://assets/windows assets/button.png" id="7_u3mou"]
+[ext_resource type="Texture2D" uid="uid://ddrual8dcs570" path="res://assets/windows assets/msn_icon.png" id="7_ujpl7"]
+[ext_resource type="Texture2D" uid="uid://c83x75felaaog" path="res://assets/windows assets/inverse_button.png" id="8_rgvul"]
+[ext_resource type="Texture2D" uid="uid://bxok6h7lgimyy" path="res://assets/windows assets/time box.png" id="9_qu6du"]
+[ext_resource type="Script" uid="uid://bbiib4aps10lm" path="res://scripts/displayTime.gd" id="10_13gyb"]
+[ext_resource type="Texture2D" uid="uid://beqsaxdvthmai" path="res://assets/windows assets/windows logo.png" id="10_ug4e4"]
+[ext_resource type="Script" uid="uid://bv3n3xcnihf7u" path="res://scripts/exit_computer.gd" id="11_hipdu"]
+[ext_resource type="Texture2D" uid="uid://1uy0mj6gxi11" path="res://assets/windows assets/fixed_large_window.png" id="12_dvotw"]
+[ext_resource type="Texture2D" uid="uid://c0q6ynmdxtydn" path="res://assets/windows assets/CloseRegular.png" id="13_asy05"]
+[ext_resource type="Texture2D" uid="uid://biqefow310vl8" path="res://assets/windows assets/ClosePressed.png" id="14_7bkbp"]
+[ext_resource type="Texture2D" uid="uid://c0w3f6nhb5e0g" path="res://assets/windows assets/shut_down_text.png" id="15_26dth"]
+[ext_resource type="Texture2D" uid="uid://bpy3qkccrlt86" path="res://assets/windows assets/shut_down.png" id="16_u3mou"]
+[ext_resource type="Script" uid="uid://dwbv5g43jfcfx" path="res://scripts/reame.gd" id="19_7by37"]
+[ext_resource type="Texture2D" uid="uid://dwhj0uvacxjn8" path="res://assets/windows assets/square_button.png" id="20_uihvv"]
+[ext_resource type="Texture2D" uid="uid://bf5og75d6hxxx" path="res://assets/windows assets/square_button_pressed.png" id="21_4a0hm"]
+[ext_resource type="Texture2D" uid="uid://0c8fwvnvilhw" path="res://assets/windows assets/underscore_button.png" id="22_3ordn"]
+[ext_resource type="Texture2D" uid="uid://cm4fqyya4rc3p" path="res://assets/windows assets/underscore_button_pressed.png" id="23_emott"]
+[ext_resource type="Texture2D" uid="uid://bxsxo4s34nw2i" path="res://assets/windows assets/read_me_ui.png" id="24_iuguo"]
+[ext_resource type="Texture2D" uid="uid://bcogueet0fqb2" path="res://assets/windows assets/notepad_icon.png" id="24_myqg6"]
+[ext_resource type="Script" uid="uid://v0c0jc5v8lpw" path="res://scripts/screen_buttons.gd" id="25_2nwe5"]
+[ext_resource type="Texture2D" uid="uid://datiiquqfib2g" path="res://assets/windows assets/file_edit_search.png" id="25_kw31w"]
+[ext_resource type="Script" uid="uid://oxqere323iyc" path="res://scripts/side_buttons.gd" id="26_puy63"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2banv"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2nwe5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_myqg6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_an14a"]
+bg_color = Color(1, 1, 1, 0.2509804)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ujpl7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_an14a"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ujpl7"]
+bg_color = Color(1, 1, 1, 0.26666668)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2nwe5"]
+bg_color = Color(1, 1, 1, 0.2509804)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_puy63"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_y0uoc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_b7bow"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hipdu"]
+bg_color = Color(1, 1, 1, 0.2509804)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_26dth"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_u3mou"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rgvul"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qu6du"]
+bg_color = Color(1, 1, 1, 0.2509804)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ug4e4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_myqg6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2nwe5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_puy63"]
+bg_color = Color(1, 1, 1, 0.2509804)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hipdu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cllq7"]
+bg_color = Color(0.7647059, 0.7647059, 0.7647059, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bdg0b"]
+texture = ExtResource("7_u3mou")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xfy2r"]
+texture = ExtResource("8_rgvul")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5pab1"]
+texture = ExtResource("9_qu6du")
+texture_margin_left = 1.0
+texture_margin_top = 1.0
+texture_margin_right = 1.0
+texture_margin_bottom = 1.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qu6du"]
+texture = ExtResource("7_u3mou")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ug4e4"]
+texture = ExtResource("8_rgvul")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_acsjh"]
+texture = ExtResource("8_rgvul")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dvotw"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_a7uje"]
+texture = ExtResource("12_dvotw")
+texture_margin_left = 6.0
+texture_margin_top = 40.0
+texture_margin_right = 6.0
+texture_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qlcmr"]
+texture = ExtResource("13_asy05")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_y5w4g"]
+texture = ExtResource("14_7bkbp")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_53rsf"]
+texture = ExtResource("20_uihvv")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r6qw7"]
+texture = ExtResource("21_4a0hm")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ivrik"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0y2qr"]
+texture = ExtResource("22_3ordn")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bjnkw"]
+texture = ExtResource("23_emott")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ce0he"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_v6sgr"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8ijck"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1jj22"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0nsjh"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xanmy"]
+texture = ExtResource("24_iuguo")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[node name="ComputerScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_an14a")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.50980395, 0.50980395, 1)
+
+[node name="icons" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 137.0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_2banv")
+
+[node name="MyComputer" type="Sprite2D" parent="icons"]
+position = Vector2(59, 52)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("1_2nwe5")
+
+[node name="Label" type="Label" parent="icons/MyComputer"]
+offset_left = -37.142853
+offset_top = 27.857145
+offset_right = 43.857147
+offset_bottom = 50.857147
+theme_override_fonts/font = ExtResource("2_puy63")
+text = "My Computer"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RecycleBin" type="Sprite2D" parent="icons"]
+position = Vector2(58.999996, 181)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("3_y0uoc")
+
+[node name="Label" type="Label" parent="icons/RecycleBin"]
+offset_left = -37.142853
+offset_top = 27.857145
+offset_right = 43.857147
+offset_bottom = 50.857147
+theme_override_fonts/font = ExtResource("2_puy63")
+text = "Recycle Bin"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EExplorer" type="Sprite2D" parent="icons"]
+position = Vector2(59, 307)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("4_b7bow")
+
+[node name="Label" type="Label" parent="icons/EExplorer"]
+offset_left = -37.142853
+offset_top = 27.857145
+offset_right = 44.285706
+offset_bottom = 62.190475
+theme_override_fonts/font = ExtResource("2_puy63")
+text = "Internet
+ Explorer"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MusicPlayer" type="Sprite2D" parent="icons"]
+position = Vector2(59, 446)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("5_hipdu")
+
+[node name="Label" type="Label" parent="icons/MusicPlayer"]
+offset_left = -37.142853
+offset_top = 27.857145
+offset_right = 43.857147
+offset_bottom = 50.857147
+theme_override_fonts/font = ExtResource("2_puy63")
+text = "CD Player"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MsnIcon" type="Sprite2D" parent="icons"]
+position = Vector2(63, 580)
+scale = Vector2(2.429687, 2.4062493)
+texture = ExtResource("7_ujpl7")
+
+[node name="Label" type="Label" parent="icons/MsnIcon"]
+offset_left = -24.694538
+offset_top = 18.285728
+offset_right = 25.929268
+offset_bottom = 42.292213
+theme_override_fonts/font = ExtResource("2_puy63")
+theme_override_font_sizes/font_size = 10
+text = "The Microsft
+Network"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SideButtons" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 176.0
+offset_bottom = 703.0
+script = ExtResource("26_puy63")
+
+[node name="my_computer_button" type="Button" parent="SideButtons"]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 14.0
+offset_right = 125.0
+offset_bottom = 119.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_2nwe5")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_myqg6")
+theme_override_styles/hover = SubResource("StyleBoxFlat_an14a")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ujpl7")
+
+[node name="recycle_button" type="Button" parent="SideButtons"]
+layout_mode = 0
+offset_top = 143.0
+offset_right = 119.0
+offset_bottom = 251.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_an14a")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ujpl7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2nwe5")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_puy63")
+
+[node name="explorer_button" type="Button" parent="SideButtons"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 270.0
+offset_right = 115.0
+offset_bottom = 396.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_y0uoc")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_b7bow")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hipdu")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_26dth")
+
+[node name="cd_button" type="Button" parent="SideButtons"]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 411.0
+offset_right = 114.0
+offset_bottom = 513.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_u3mou")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_rgvul")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qu6du")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ug4e4")
+
+[node name="msn_button" type="Button" parent="SideButtons"]
+layout_mode = 0
+offset_top = 536.0
+offset_right = 129.0
+offset_bottom = 681.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_myqg6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_2nwe5")
+theme_override_styles/hover = SubResource("StyleBoxFlat_puy63")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_hipdu")
+script = ExtResource("25_2nwe5")
+
+[node name="Bottom Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -57.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_cllq7")
+
+[node name="Start_Button" type="Button" parent="Bottom Panel"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 112.0
+offset_bottom = 52.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_26dth")
+theme_override_font_sizes/font_size = 27
+theme_override_styles/normal = SubResource("StyleBoxTexture_bdg0b")
+theme_override_styles/hover = SubResource("StyleBoxTexture_xfy2r")
+text = "Start "
+alignment = 2
+expand_icon = true
+script = ExtResource("11_hipdu")
+
+[node name="TimePanel" type="Panel" parent="Bottom Panel"]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -123.0
+offset_top = 3.0
+offset_right = -5.0
+offset_bottom = -5.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_5pab1")
+
+[node name="TimeLabel" type="Label" parent="Bottom Panel/TimePanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -51.0
+offset_top = -16.5
+offset_right = 50.0
+offset_bottom = 20.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_puy63")
+theme_override_font_sizes/font_size = 27
+text = "5:27 PM"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("10_13gyb")
+
+[node name="Timer" type="Timer" parent="Bottom Panel/TimePanel"]
+
+[node name="WindowsLogo" type="Sprite2D" parent="Bottom Panel"]
+position = Vector2(25, 24)
+scale = Vector2(2, 2)
+texture = ExtResource("10_ug4e4")
+
+[node name="shut_down_button" type="Button" parent="Bottom Panel"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = -58.0
+offset_right = 233.0
+offset_bottom = 5.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_qu6du")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ug4e4")
+theme_override_styles/hover = SubResource("StyleBoxTexture_acsjh")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_dvotw")
+
+[node name="ShutDownText" type="Sprite2D" parent="Bottom Panel/shut_down_button"]
+position = Vector2(119, 32.999985)
+scale = Vector2(0.6388889, 0.5182934)
+texture = ExtResource("15_26dth")
+
+[node name="ShutDown" type="Sprite2D" parent="Bottom Panel/shut_down_button"]
+position = Vector2(29, 32)
+scale = Vector2(1.3125, 1.34375)
+texture = ExtResource("16_u3mou")
+
+[node name="README" type="Control" parent="."]
+visible = false
+anchors_preset = 0
+offset_left = 412.0
+offset_top = 80.0
+offset_right = 898.0
+offset_bottom = 556.0
+script = ExtResource("19_7by37")
+
+[node name="Panel" type="Panel" parent="README"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_a7uje")
+
+[node name="close_button" type="Button" parent="README"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.95600003
+anchor_top = 0.038000003
+anchor_right = 0.95600003
+anchor_bottom = 0.038000003
+offset_left = -8.660004
+offset_top = -9.050001
+offset_right = 11.339996
+offset_bottom = 8.949999
+theme_override_styles/normal = SubResource("StyleBoxTexture_qlcmr")
+theme_override_styles/hover = SubResource("StyleBoxTexture_y5w4g")
+
+[node name="square_button" type="Button" parent="README"]
+layout_mode = 0
+offset_left = 430.0
+offset_top = 9.0
+offset_right = 450.0
+offset_bottom = 27.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_53rsf")
+theme_override_styles/hover = SubResource("StyleBoxTexture_r6qw7")
+theme_override_styles/focus = SubResource("StyleBoxTexture_ivrik")
+
+[node name="line_button" type="Button" parent="README"]
+layout_mode = 0
+offset_left = 404.0
+offset_top = 9.0
+offset_right = 424.0
+offset_bottom = 27.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_0y2qr")
+theme_override_styles/hover = SubResource("StyleBoxTexture_bjnkw")
+theme_override_styles/focus = SubResource("StyleBoxTexture_ce0he")
+
+[node name="drag_button" type="Button" parent="README"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.016
+anchor_bottom = 0.017
+offset_left = 6.0
+offset_top = 5.0
+offset_right = 393.24
+offset_bottom = 21.925
+theme_override_styles/normal = SubResource("StyleBoxTexture_v6sgr")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_8ijck")
+theme_override_styles/hover = SubResource("StyleBoxTexture_1jj22")
+theme_override_styles/focus = SubResource("StyleBoxTexture_0nsjh")
+
+[node name="Label" type="Label" parent="README"]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 6.0
+offset_right = 276.0
+offset_bottom = 30.0
+theme_override_fonts/font = ExtResource("2_puy63")
+text = "General- Notepad"
+vertical_alignment = 1
+
+[node name="Panel2" type="Panel" parent="README"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 62.0
+offset_right = 472.0
+offset_bottom = 465.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_xanmy")
+
+[node name="FileEditSearch" type="Sprite2D" parent="README"]
+position = Vector2(103.12499, 46.874992)
+scale = Vector2(0.31694216, 0.32333308)
+texture = ExtResource("25_kw31w")
+
+[node name="NotepadIcon" type="Sprite2D" parent="README"]
+position = Vector2(21, 17.25)
+scale = Vector2(0.59375, 0.64062506)
+texture = ExtResource("24_myqg6")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="README"]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 63.0
+offset_right = 470.0
+offset_bottom = 461.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="README/ScrollContainer"]
+layout_mode = 2
+
+[connection signal="button_down" from="SideButtons/msn_button" to="SideButtons/msn_button" method="_on_button_down"]
+[connection signal="button_down" from="Bottom Panel/Start_Button" to="Bottom Panel/Start_Button" method="_on_start_button_down"]
+[connection signal="button_down" from="Bottom Panel/shut_down_button" to="Bottom Panel/Start_Button" method="_on_shut_down_button_down"]
+[connection signal="button_down" from="README/close_button" to="README" method="_on_close_button_button_down"]
+[connection signal="button_down" from="README/drag_button" to="README" method="_on_drag_button_button_down"]
+[connection signal="button_up" from="README/drag_button" to="README" method="_on_drag_button_button_up"]
